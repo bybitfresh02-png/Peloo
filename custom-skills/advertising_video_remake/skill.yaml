@@ -1,0 +1,13 @@
+name: "advertising_video_remake"
+title: "Video Ad Remake"
+description: "Remake a short video ad with genuinely new movement and transitions when the user says the previous cut feels repetitive or weak."
+category: "Work and knowledge"
+include_in_prompt: false
+amends:
+  skill: advertising_campaigns
+  reviewed_revision: 12b1e7e41cc3ce16e11bb2e87b515bd8e6c0339235fa894b12de2e5fbbcc7b9a
+skill_improvement:
+  managed: true
+  status: active
+  history:
+    - "2026-12-19 Created after a remake reused the previous movement and transitions and the user rejected it as repetitive, then a new concept with banned old movements succeeded."

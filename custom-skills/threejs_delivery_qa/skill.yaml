@@ -1,0 +1,8 @@
+name: threejs_delivery_qa
+title: Three.js Delivery QA Gate
+description: Run a measured audit and frame grid self-critique before delivering any Three.js animation or film, so visual defects and fake audit numbers are caught before the user sees them.
+category: Media
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

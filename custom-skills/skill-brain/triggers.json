@@ -1,0 +1,627 @@
+{
+  "_catatan": "Pemicu routing Otak Skill. Edit bebas. skills: frasa pemicu per skill (huruf kecil). synonyms: kata Indonesia -> padanan Inggris untuk skill bawaan. explicit_only: skill yang hanya dipilih otomatis kalau namanya disebut atau frasa pemicunya cocok. default: skill cadangan kalau tidak ada yang cocok.",
+  "default": "obrolan-workflow",
+  "explicit_only": [
+    "prompt-craft"
+  ],
+  "skills": {
+    "ai-video-prompt-director": [
+      "prompt video",
+      "video ai",
+      "storyboard",
+      "text to video",
+      "image to video",
+      "shot list",
+      "per shot",
+      "kontinuitas karakter",
+      "sinematik",
+      "sutradara",
+      "bahasa kamera",
+      "adegan"
+    ],
+    "prompt-json-video-ai": [
+      "prompt json",
+      "json video",
+      "json prompt",
+      "video ai",
+      "prompt video",
+      "smooth natural",
+      "gerakan natural",
+      "pov"
+    ],
+    "video_iklan_gacor": [
+      "video iklan",
+      "iklan video",
+      "iklan gacor",
+      "scroll stopping",
+      "hook iklan",
+      "video promosi",
+      "iklan produk",
+      "ads video",
+      "iklan pendek"
+    ],
+    "advertising_video_remake": [
+      "remake iklan",
+      "remake video",
+      "iklan terasa monoton",
+      "gerakan baru",
+      "transisi baru",
+      "ulang iklan",
+      "iklan sebelumnya",
+      "potongan sebelumnya"
+    ],
+    "motion-typography-code": [
+      "motion typography",
+      "tipografi bergerak",
+      "kinetic typography",
+      "teks animasi",
+      "animasi teks",
+      "lyric video",
+      "title animation",
+      "tulisan bergerak",
+      "teks bergerak",
+      "typography code"
+    ],
+    "motion-typography-workflow": [
+      "motion typography",
+      "motion code",
+      "workflow motion",
+      "kinetic typography",
+      "teks bergerak",
+      "animasi teks"
+    ],
+    "motion-typography-techniques": [
+      "motion typography",
+      "teknik motion",
+      "kinetic typography",
+      "after effects",
+      "animasi teks"
+    ],
+    "motion-typography-cases": [
+      "motion typography",
+      "timing teks",
+      "kinetic typography",
+      "animasi teks"
+    ],
+    "motion-typography-platforms-edge": [
+      "motion typography",
+      "export video",
+      "edge case",
+      "platform motion"
+    ],
+    "motion-code": [
+      "motion code",
+      "three js",
+      "threejs",
+      "gsap",
+      "split text",
+      "animasi teks",
+      "motion typography",
+      "performa animasi"
+    ],
+    "video-transition": [
+      "transisi video",
+      "video transition",
+      "transisi",
+      "whip pan",
+      "match cut",
+      "crossfade",
+      "wipe",
+      "jump cut",
+      "cut on action"
+    ],
+    "video-transition-techniques": [
+      "transisi video",
+      "video transition",
+      "jenis transisi",
+      "katalog shot",
+      "sinkron audio"
+    ],
+    "video-transition-cases": [
+      "transisi video",
+      "video transition",
+      "resep transisi",
+      "transisi genre"
+    ],
+    "video-transition-platforms-edge": [
+      "transisi video",
+      "video transition",
+      "workflow produksi",
+      "software editing"
+    ],
+    "obrolan-workflow": [
+      "obrolan",
+      "ngobrol",
+      "gaya jawab",
+      "gaya bicara",
+      "santai",
+      "kasar",
+      "balas chat"
+    ],
+    "obrolan-cases": [
+      "obrolan",
+      "pertanyaan jebakan",
+      "pertanyaan berlapis",
+      "keadaan juant"
+    ],
+    "obrolan-debate": [
+      "debat",
+      "argumen",
+      "falasi",
+      "koreksi",
+      "bantah",
+      "adu argumen",
+      "kamu salah"
+    ],
+    "obrolan-technical": [
+      "debug",
+      "error",
+      "bug",
+      "review kode",
+      "brainstorm",
+      "arsitektur",
+      "kode error",
+      "performa"
+    ],
+    "skill-upgrade-24-7": [
+      "upgrade skill",
+      "perbarui skill",
+      "update skill",
+      "skill md",
+      "changelog skill",
+      "sempurnakan skill",
+      "tingkatkan skill",
+      "upgrade semua skill",
+      "24 7"
+    ],
+    "caption-komunikasi-organik": [
+      "caption",
+      "kapsyen",
+      "postingan",
+      "konten sosmed",
+      "copywriting",
+      "komunikasi organik",
+      "caption instagram",
+      "caption tiktok",
+      "hook caption",
+      "kontes"
+    ],
+    "desain-layout-teks": [
+      "layout teks",
+      "susunan teks",
+      "layout rapi",
+      "hierarki teks",
+      "tata letak",
+      "rapih",
+      "teks berantakan",
+      "poster teks"
+    ],
+    "frame-by-frame-animation": [
+      "frame by frame",
+      "120fps",
+      "animasi smooth",
+      "interpolasi",
+      "easing",
+      "per frame",
+      "gambar berurutan",
+      "smooth motion"
+    ],
+    "prompt-ideation-logic": [
+      "ide prompt",
+      "ide konten",
+      "ide iklan",
+      "brainstorm ide",
+      "ide kreatif",
+      "logika ide",
+      "sudut hook",
+      "buatkan prompt",
+      "tulis prompt",
+      "perbaiki prompt",
+      "susun prompt",
+      "prompt gambar"
+    ],
+    "threejs-code": [
+      "three js",
+      "threejs",
+      "three.js",
+      "webgl",
+      "3d text",
+      "teks 3d",
+      "instancedmesh",
+      "shader material",
+      "troika",
+      "textgeometry",
+      "raycaster",
+      "postprocessing",
+      "post processing",
+      "bloom",
+      "orbitcontrols",
+      "glsl"
+    ],
+    "threejs-advanced": [
+      "three js lanjut",
+      "threejs lanjutan",
+      "threejs advanced",
+      "gpgpu",
+      "ping pong",
+      "render target",
+      "fbm",
+      "noise shader",
+      "domain warp",
+      "fresnel",
+      "physicalmaterial",
+      "transmission",
+      "pmrem",
+      "envmap",
+      "tone mapping",
+      "shadow map",
+      "gltf",
+      "animationmixer",
+      "morph target",
+      "catmullrom",
+      "spline kamera",
+      "gpu picking",
+      "instancedbufferattribute",
+      "shaderpass",
+      "custom post",
+      "offscreencanvas",
+      "worker three",
+      "audio reaktif",
+      "context loss",
+      "frustum",
+      "glsl"
+    ],
+    "threejs-pro": [
+      "raymarch",
+      "raymarching",
+      "sphere tracing",
+      "signed distance",
+      "ssao",
+      "gtao",
+      "ambient occlusion",
+      "outlinepass",
+      "outline pass",
+      "smaa",
+      "fxaa",
+      "msaa",
+      "reflector",
+      "csm",
+      "cascaded shadow",
+      "logarithmicdepthbuffer",
+      "depth precision",
+      "z-fighting",
+      "color management",
+      "linear workflow",
+      "colorspace",
+      "render order",
+      "renderorder",
+      "depthtexture",
+      "soft particles",
+      "overdraw",
+      "matrix order",
+      "world matrix",
+      "normal matrix"
+    ]
+  },
+  "synonyms": {
+    "latihan": [
+      "workout",
+      "exercise",
+      "fitness",
+      "training"
+    ],
+    "olahraga": [
+      "workout",
+      "fitness",
+      "exercise"
+    ],
+    "gym": [
+      "workout",
+      "fitness"
+    ],
+    "kebugaran": [
+      "fitness",
+      "wearables"
+    ],
+    "kesehatan": [
+      "health",
+      "review"
+    ],
+    "dokumen": [
+      "document",
+      "documents",
+      "docx",
+      "pdf"
+    ],
+    "laporan": [
+      "report",
+      "document",
+      "documents"
+    ],
+    "spreadsheet": [
+      "xlsx",
+      "excel",
+      "documents"
+    ],
+    "excel": [
+      "xlsx",
+      "spreadsheet",
+      "documents"
+    ],
+    "presentasi": [
+      "presentation",
+      "pptx",
+      "slides",
+      "documents"
+    ],
+    "slide": [
+      "presentation",
+      "pptx",
+      "slides"
+    ],
+    "pdf": [
+      "document",
+      "documents"
+    ],
+    "email": [
+      "mail",
+      "inbox",
+      "email-management"
+    ],
+    "surel": [
+      "email",
+      "mail"
+    ],
+    "jadwal": [
+      "schedule",
+      "scheduling",
+      "calendar"
+    ],
+    "kalender": [
+      "calendar",
+      "scheduling"
+    ],
+    "rapat": [
+      "meeting",
+      "follow-up"
+    ],
+    "pertemuan": [
+      "meeting",
+      "scheduling"
+    ],
+    "tugas": [
+      "task",
+      "tasks",
+      "task-management"
+    ],
+    "belanja": [
+      "shopping",
+      "product",
+      "deal"
+    ],
+    "beli": [
+      "shopping",
+      "product",
+      "marketplaces"
+    ],
+    "harga": [
+      "price",
+      "deal",
+      "shopping"
+    ],
+    "hotel": [
+      "booking",
+      "accommodation"
+    ],
+    "penginapan": [
+      "hotel",
+      "booking",
+      "accommodation"
+    ],
+    "pesawat": [
+      "flight",
+      "flights"
+    ],
+    "penerbangan": [
+      "flight",
+      "tracking"
+    ],
+    "kereta": [
+      "transport",
+      "trip"
+    ],
+    "liburan": [
+      "trip",
+      "travel",
+      "planning"
+    ],
+    "perjalanan": [
+      "trip",
+      "travel",
+      "planning"
+    ],
+    "wisata": [
+      "trip",
+      "travel",
+      "place"
+    ],
+    "restoran": [
+      "restaurant",
+      "reservation",
+      "reservations"
+    ],
+    "reservasi": [
+      "reservation",
+      "booking",
+      "restaurant"
+    ],
+    "makanan": [
+      "food",
+      "ordering",
+      "groceries"
+    ],
+    "belanjaan": [
+      "groceries",
+      "shopping"
+    ],
+    "musik": [
+      "music",
+      "discovery"
+    ],
+    "lagu": [
+      "music",
+      "song"
+    ],
+    "podcast": [
+      "podcast",
+      "audio",
+      "generate_podcast"
+    ],
+    "transkrip": [
+      "transcribe",
+      "recordings",
+      "transcript"
+    ],
+    "rekaman": [
+      "recordings",
+      "transcribe",
+      "audio"
+    ],
+    "terjemah": [
+      "translation",
+      "translate"
+    ],
+    "terjemahkan": [
+      "translation",
+      "translate"
+    ],
+    "gambar": [
+      "image",
+      "images",
+      "photo"
+    ],
+    "foto": [
+      "image",
+      "photo",
+      "media"
+    ],
+    "riset": [
+      "research",
+      "wide-research"
+    ],
+    "penelitian": [
+      "research"
+    ],
+    "peta": [
+      "map",
+      "place",
+      "location"
+    ],
+    "lokasi": [
+      "place",
+      "location",
+      "map"
+    ],
+    "rumah": [
+      "home",
+      "house",
+      "search"
+    ],
+    "kpr": [
+      "mortgage",
+      "comparison"
+    ],
+    "keuangan": [
+      "finance",
+      "financial",
+      "budget"
+    ],
+    "anggaran": [
+      "budget",
+      "finance"
+    ],
+    "tabungan": [
+      "savings",
+      "financial",
+      "planning"
+    ],
+    "investasi": [
+      "investment",
+      "financial",
+      "planning"
+    ],
+    "bisnis": [
+      "business",
+      "brief"
+    ],
+    "toko": [
+      "store",
+      "operations",
+      "business"
+    ],
+    "iklan": [
+      "advertising",
+      "campaigns",
+      "ads"
+    ],
+    "kampanye": [
+      "campaign",
+      "campaigns",
+      "advertising"
+    ],
+    "publikasi": [
+      "publishing",
+      "social"
+    ],
+    "langganan": [
+      "subscription",
+      "status"
+    ],
+    "konser": [
+      "event",
+      "tickets"
+    ],
+    "tiket": [
+      "tickets",
+      "event",
+      "booking"
+    ],
+    "ingat": [
+      "remember"
+    ],
+    "lupakan": [
+      "forget"
+    ],
+    "hapus": [
+      "forget"
+    ],
+    "tujuan": [
+      "goals",
+      "goal"
+    ],
+    "target": [
+      "goals",
+      "goal"
+    ],
+    "formulir": [
+      "form",
+      "design"
+    ],
+    "pelanggan": [
+      "customer",
+      "outreach"
+    ],
+    "umpan": [
+      "feedback"
+    ],
+    "perangkat": [
+      "device",
+      "data"
+    ],
+    "lampu": [
+      "home",
+      "control",
+      "device"
+    ]
+  }
+}

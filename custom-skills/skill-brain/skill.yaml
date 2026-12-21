@@ -1,0 +1,5 @@
+name: "skill-brain"
+title: "Otak Skill"
+description: "Otak wajib-baca-ulang untuk Muse: tiap job menampilkan semua skill, memilih yang relevan, memaksa baca penuh per bagian, gate sebelum kerja, checkpoint, finish, dan sapuan penuh semua skill."
+category: "Work and knowledge"
+include_in_prompt: true

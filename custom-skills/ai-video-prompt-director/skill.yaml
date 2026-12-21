@@ -1,0 +1,5 @@
+name: "ai-video-prompt-director"
+title: "AI Video Prompt Director"
+description: "Logika sutradara untuk menulis prompt video AI (alat atau model apa pun) yang full detail - dari premis, storyboard dan shot list, bahasa kamera dan lensa, koreografi gerak, fisika, psikologi karakter dan penonton, cahaya, suara, sampai kontinuitas dan debugging hasil gagal. Gunakan skill ini setiap kali pengguna menyebut prompt video AI, text-to-video, image-to-video, storyboard, shot list, video sinematik, gerakan kamera, iklan/reels/TikTok/film pendek AI, atau meminta \"buatkan prompt video\", \"bikin video AI\", \"perbaiki prompt video saya\", walaupun tidak menyebut kata skill. Use when writing, improving or debugging any AI video generation prompt or storyboard."
+category: "Work and knowledge"
+include_in_prompt: true
