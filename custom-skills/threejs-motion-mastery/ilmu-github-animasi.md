@@ -133,3 +133,35 @@ lottie-web.md, motion-canvas.md di folder ini.
   sesudahnya; simpan asal/stack tiap cue untuk QA menunjuk baris naskah.
 - Koleksi per-frame: pool + kapasitas ganda, nol alokasi sesudah warm-up;
   jangan tahan referensi basi di slot lama.
+
+## Ronde 2 (2026-12-21): ComfyUI, Whisper, yt-dlp, OpenCV, Godot, MoviePy, Tone.js
+
+Detail: ~/workspace/ilmu-github/RINGKASAN-RONDE2.md + ronde2-<repo>.md.
+
+- yt-dlp (217rb, Unlicense, 9/10): manifest render.json satu dict kontrak;
+  DSL profil render + dry-run; segmen berlabel hook/jumpscare/cta mode
+  mark/remove memotong media+subtitle; chapter kelas satu → clip otomatis;
+  postprocessor chain bertahap; render-archive idempoten.
+- ComfyUI (152rb, GPL-3.0, 8/10): graf resep JSON per film, cache
+  tanda-tangan input + partial re-execution (ubah node terakhir, hanya
+  hilirnya jalan), lazy input, subgraph per format, resep+seed tertanam MP4.
+  Ambil konsep tulis ulang bersih, jangan tempel kode GPL/custom node.
+- Godot (122rb, MIT, 9/10): AnimationPlayer→Mixer→AnimationTree; urutan
+  klip→blend→IK→spring→constraint; root motion, klip RESET, OneShot,
+  Blend2 berfilter per track, state switch Immediate/Sync/At End;
+  Movie Maker fixed-fps + audio lockstep memvalidasi render deterministik.
+- Whisper (115rb, MIT, 9/10): word_timestamps DTW = aligner teks
+  kata-per-kata chibi; probability rendah penanda QC; initial_prompt kunci
+  ejaan lokal; anti-halusinasi berlapis; clip_timestamps presisi kata;
+  transkripsi sekali simpan JSON, temperature 0, fp16 mati di CPU.
+- OpenCV (92rb, Apache-2.0, 9/10): chroma key berlapis soft-alpha→despill→
+  morphology→feather→temporal anti-flicker; LK/DIS optical flow, MOG2,
+  FaceDetectorYN landmark mata; stabilisasi dan kebalikannya shake horor;
+  QA flow magnitude anti-diam. Haar/HOG keluar core di 5.x.
+- MoviePy (15rb, MIT, 8/10): Clip=frame_function(t) murni, Effect dataclass
+  idempoten, mask adalah clip, TextClip auto-fit bisection+ascent/descent,
+  detect_scenes, MakeLoopable. Default encode-nya jangan dipakai.
+- Tone.js (15rb, MIT, 9/10): Transport + bahasa waktu musikal, Sequence
+  sub-array pattern jedag, MembraneSynth resep kick, sintesis nol sampel;
+  satu daftar event → audio + frame round(t×30) nol drift; Offline render
+  WAV lalu mux; acak ber-seed, node di closure bukan di callback.
